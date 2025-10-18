@@ -53,6 +53,10 @@ class MoviesViewModel: ViewModel() {
         }
     }
 
+    fun onMovieClicked(movie: Movie){
+        Log.d("MoviesViewModel", "onMovieClicked")
+    }
+
 }
 
 sealed interface MoviesScreenState{
